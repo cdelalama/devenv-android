@@ -1,3 +1,10 @@
+## [0.2.8] - 2026-12-24
+
+### Changed
+
+- Adopt DocKit 4.34.3 for topic recovery and a choice before future upgrades.
+  [Recovery procedure](docs/RESUMING_WORK.md). Preserve project-specific checks and earlier evidence.
+
 ## [0.2.7] - 2026-11-20
 
 ### Changed

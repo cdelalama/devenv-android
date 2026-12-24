@@ -1,0 +1,43 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "exec sh \"${CLAUDE_PROJECT_DIR:?}/scripts/dockit-bootstrap-context.sh\" --json --project \"$CLAUDE_PROJECT_DIR\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "command": "exec sh \"${CLAUDE_PROJECT_DIR:?}/scripts/dockit-session-gate.sh\" --start --project \"$CLAUDE_PROJECT_DIR\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "exec sh \"$CLAUDE_PROJECT_DIR/scripts/dockit-session-gate.sh\" --stop",
+            "timeout": 20,
+            "onFailure": "block",
+            "shell": "bash"
+          }
+        ]
+      }
+    ],
+    "PreCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '{\"systemMessage\": \"IMPORTANT: Before this session ends, update docs/llm/HANDOFF.md (Last Updated date + status) and add an entry to docs/llm/HISTORY.md. Run scripts/dockit-validate-session.sh --human to check.\"}'"
+          }
+        ]
+      }
+    ]
+  }
+}

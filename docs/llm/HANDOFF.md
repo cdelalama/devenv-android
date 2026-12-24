@@ -1,6 +1,7 @@
-Last Updated: 2026-11-20 - Codex (shared tooling installation; historical observations preserved).
+Last Updated: 2026-12-24 - Codex. [DocKit 4.34.3](DOCKIT_ADOPTION.md) for topic recovery and upgrade prompts. Product scope unchanged.
+Previous checkpoint: 2026-11-20 - Codex (shared tooling installation; historical observations preserved).
 
-<!-- doc-version: 0.2.7 -->
+<!-- doc-version: 0.2.8 -->
 # Handoff - devenv-android
 
 ## Current Status

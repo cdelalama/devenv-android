@@ -1,3 +1,24 @@
+## 2026-12-24 - DocKit 4.34.3 topic recovery and upgrade choice
+
+The full adoption uses LLM-DocKit bdcd4b270fb88a59d6b00b11dca74e2f0a30861d on
+the project base 01abfc5155f8ed0d66436f5e8651414ee82e1c14. Verify the
+[portable record](../../.dockit-version.json) in a fresh checkout with the
+approved central `scripts/dockit-adoption.py --project PATH`.
+
+Read [the procedure](../RESUMING_WORK.md) and [topic routes](RESUME.md).
+Recover the details, older attempts, live constraints and uncertainty yourself.
+Keep evidence in owner records when a topic leaves the handoff. Prepend new
+HISTORY entries and preserve the earlier entries in order. Ask once about
+a verified newer release, respecting prior approval or deferral.
+The [owner exceptions](../../.dockit-preserve) retain project copies. Review
+them before adopting changes to these paths.
+
+
+This is tooling maintenance. Preserve product priorities, the existing
+client trust settings, approval boundaries and historical evidence. Check
+the actual client before claiming activation. No deployment or runtime
+acceptance follows from this update.
+
 # DocKit adoption - 2026-09-23
 
 Source: LLM-DocKit 4.16.3, patch candidate based on revision 361b393; final provenance is in the fleet report.

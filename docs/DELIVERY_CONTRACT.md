@@ -1,4 +1,4 @@
-<!-- doc-version: 0.2.7 -->
+<!-- doc-version: 0.2.8 -->
 # Delivery evidence contract v1
 
 Status: schema 1 delivered in DocKit 4.16.0; not deployment authorization.

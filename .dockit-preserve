@@ -1,0 +1,8 @@
+# Project-owned paths for DocKit 4.34.3. Retain the existing issue and PR
+# workflow without introducing new GitHub forms. Review exceptions before sync.
+.github/ISSUE_TEMPLATE/bug_report.md
+.github/PULL_REQUEST_TEMPLATE.md
+docs/version-sync-manifest.yml
+scripts/bump-version.sh
+scripts/check-version-sync.sh
+scripts/pre-commit-hook.sh

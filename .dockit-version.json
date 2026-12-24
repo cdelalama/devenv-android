@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "version": "4.34.3",
+  "mode": "full",
+  "owner_files": [
+    ".github/ISSUE_TEMPLATE/bug_report.md",
+    ".github/PULL_REQUEST_TEMPLATE.md",
+    "docs/version-sync-manifest.yml",
+    "scripts/bump-version.sh",
+    "scripts/check-version-sync.sh",
+    "scripts/pre-commit-hook.sh"
+  ],
+  "excluded_sections": [],
+  "managed_sha256": "e494364a49ec55d5dcb92b7e8cab33e9653cbe67fa4224c7732492a406f43707",
+  "source": "bdcd4b270fb88a59d6b00b11dca74e2f0a30861d"
+}

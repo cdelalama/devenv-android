@@ -1,3 +1,5 @@
+- 2026-12-24 - Codex - Source 0.2.8. Adopt DocKit 4.34.3 for [topic recovery](RESUME.md) and the upgrade choice. See [scope and ownership](DOCKIT_ADOPTION.md). Prior evidence and product work retained. Trace: role=executor; state=dockit-source-adoption; validation=compare-managed-files-and-cold-retrieval; next=verify-published-checkout. Dossier=no_change.
+
 - 2026-11-20 - Codex - Selectively installed reviewed DocKit aa04548 disposable-runtime policy and advisory checker; managed hashes/selected checks recorded by Home Infra. Runtime and product priorities unchanged; Dossier no_change for tooling-only adoption.
 # Session History - devenv-android
 
