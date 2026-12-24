@@ -1,3 +1,10 @@
+## [0.2.9] - 2026-12-24
+
+### Changed
+
+- Adopt DocKit 4.34.4 for session checks and standalone validation.
+  [Recovery procedure](docs/RESUMING_WORK.md). Preserve project-specific checks and earlier evidence.
+
 ## [0.2.8] - 2026-12-24
 
 ### Changed

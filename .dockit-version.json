@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "4.34.3",
+  "version": "4.34.4",
   "mode": "full",
   "owner_files": [
     ".github/ISSUE_TEMPLATE/bug_report.md",
@@ -11,6 +11,6 @@
     "scripts/pre-commit-hook.sh"
   ],
   "excluded_sections": [],
-  "managed_sha256": "e494364a49ec55d5dcb92b7e8cab33e9653cbe67fa4224c7732492a406f43707",
-  "source": "bdcd4b270fb88a59d6b00b11dca74e2f0a30861d"
+  "managed_sha256": "e3a2c7158b1a77b8264cbe03cf97bc53039f4fe2486933bd3df345d361ba2718",
+  "source": "465eb09deb03bb88741847ec3c31b827c0af41ea"
 }

@@ -1,3 +1,11 @@
+## 2026-12-24 - DocKit 4.34.4
+
+Project base `0150dd19a7fe090a918c62d773e77f92d9d110b0`, approved toolkit
+`465eb09deb03bb88741847ec3c31b827c0af41ea`. Follow [the recovery guide](../RESUMING_WORK.md)
+and [topic routes](RESUME.md). Preserve earlier decisions, client trust
+and the operator's release choice. Check the installed client separately.
+A slow diagnostic leaves a manual check. Resolve intake before runtime work.
+
 ## 2026-12-24 - DocKit 4.34.3 topic recovery and upgrade choice
 
 The full adoption uses LLM-DocKit bdcd4b270fb88a59d6b00b11dca74e2f0a30861d on
